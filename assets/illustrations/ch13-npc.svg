@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<defs><g id="ch13-glow"><circle r="26" fill="#e6b7b4" fill-opacity=".35"/><circle r="15" fill="#e6b7b4" fill-opacity=".6"/><circle r="5.5" fill="#a9545c"/></g></defs>
+<path d="M120 250c-6-112 90-186 210-186 126 0 214 70 214 178 0 112-90 178-216 178-118 0-202-60-208-170z" fill="#e3ece6"/>
+<g fill="none" stroke="#2f6f73" stroke-width="2.5" stroke-linecap="round" stroke-opacity=".8"><path d="M182 172a100 100 0 0 0 0 88M160 160a124 124 0 0 0 0 112M138 148a148 148 0 0 0 0 136"/></g>
+<path d="M120 480c10-46 66-70 112-82 30 20 100 20 130 0 58 10 118 34 138 82z" fill="#4f7fa6"/>
+<path d="M232 398l26 30 12-22zM362 398l-28 30-10-22z" fill="#b9d0e4"/>
+<path d="M226 400c10-26 10-58 6-88-12-22-22-42-22-72 0-80 50-128 110-128 48 0 72 38 70 74 8 20 16 36 20 48 2 8-12 12-12 12 6 8 0 12-2 12 6 6 2 14 2 14 0 20-16 26-30 30-12 4-26 8-28 18-2 28 2 54 10 74-40 18-100 18-124 6z" fill="#f1c9a5"/>
+<path d="M214 252c-14-80 30-140 100-140 40 0 70 20 76 54-14-14-36-20-56-14-20 6-30 30-46 40-14 8-30 6-40 20-8 12-10 26-10 40z" fill="#c8b8a3"/>
+<path d="M282 196c-14-2-22 10-20 26 2 14 12 22 22 18" fill="#d9a27b"/>
+<path d="M276 206c6 0 8 8 4 14" fill="none" stroke="#a86f4c" stroke-width="2" stroke-linecap="round"/>
+<path d="M300 278c20 20 50 26 66 22" fill="none" stroke="#a86f4c" stroke-opacity=".5" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M384 236c4 2 8 2 12 0" fill="none" stroke="#a86f4c" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+<use href="#ch13-glow" x="276" y="212"/>
+<use href="#ch13-glow" x="350" y="226"/>
+<use href="#ch13-glow" x="364" y="284"/>
+<use href="#ch13-glow" x="290" y="352"/>
+<path d="M512 270c-16 22-24 34-24 46a24 24 0 0 0 48 0c0-12-8-24-24-46z" fill="#4f7fa6"/>
+<path d="M502 316c0 8 4 12 10 14" fill="none" stroke="#e2ecf4" stroke-width="3" stroke-linecap="round"/>
+<path d="M552 330c-8 11-12 17-12 23a12 12 0 0 0 24 0c0-6-4-12-12-23z" fill="#b9d0e4"/>
+<circle cx="476" cy="130" r="4" fill="#c9a227"/>
+<path d="M500 160v14M493 167h14" stroke="#9fbcad" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

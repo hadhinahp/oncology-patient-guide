@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<path d="M96 254c-6-104 94-172 224-172 132 0 226 72 226 176 0 104-96 160-226 160-126 0-218-60-224-164z" fill="#dcebea"/>
+<!-- calendar dots -->
+<g>
+<rect x="66" y="72" width="132" height="112" rx="14" fill="#faf7f2"/>
+<path d="M66 86a14 14 0 0 1 14-14h104a14 14 0 0 1 14 14v12H66z" fill="#2f6f73"/>
+<g fill="#c9bde3"><circle cx="88" cy="118" r="4"/><circle cx="110" cy="118" r="4"/><circle cx="132" cy="118" r="4"/><circle cx="154" cy="118" r="4"/><circle cx="110" cy="140" r="4"/><circle cx="132" cy="140" r="4"/><circle cx="154" cy="140" r="4"/><circle cx="176" cy="140" r="4"/><circle cx="88" cy="162" r="4"/><circle cx="110" cy="162" r="4"/><circle cx="154" cy="162" r="4"/><circle cx="176" cy="162" r="4"/></g>
+<g fill="#2f6f73"><circle cx="176" cy="118" r="7"/><circle cx="88" cy="140" r="7"/><circle cx="132" cy="162" r="7"/></g>
+</g>
+<!-- bone -->
+<g transform="rotate(-30 330 270)">
+<path d="M190 270c0-16-30-14-34-34-4-24 26-34 40-20 6-18 36-18 40 4 4 20-10 28-10 36v28c0 8 14 16 10 36-4 22-34 22-40 4-14 14-44 4-40-20 4-20 34-18 34-34z" fill="#faf7f2" stroke="#c8b8a3" stroke-width="3" stroke-linejoin="round"/>
+<path d="M236 256h188v28H236z" fill="#faf7f2"/>
+<path d="M236 256h188M236 284h188" stroke="#c8b8a3" stroke-width="3"/>
+<path d="M470 270c0 16 30 14 34 34 4 24-26 34-40 20-6 18-36 18-40-4-4-20 10-28 10-36v-28c0-8-14-16-10-36 4-22 34-22 40-4 14-14 44-4 40 20-4 20-34 18-34 34z" fill="#faf7f2" stroke="#c8b8a3" stroke-width="3" stroke-linejoin="round"/>
+<path d="M252 264h40" stroke="#e9e1d6" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="330" cy="270" rx="24" ry="60" fill="none" stroke="#2f6f73" stroke-width="9"/>
+<path d="M330 210a24 60 0 0 1 0 120" fill="none" stroke="#9cc6c4" stroke-width="9"/>
+</g>
+<!-- shield -->
+<path d="M480 300l40 13v30c0 28-18 48-40 58-22-10-40-30-40-58v-30z" fill="#5f4492"/>
+<path d="M464 344l12 12 22-24" fill="none" stroke="#faf7f2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- IV drop -->
+<path d="M520 92c-14 18-20 28-20 38a20 20 0 0 0 40 0c0-10-6-20-20-38z" fill="#2f6f73"/>
+<path d="M512 132c0 6 3 10 8 12" fill="none" stroke="#dcebea" stroke-width="3" stroke-linecap="round"/>
+<circle cx="140" cy="380" r="4" fill="#c9a227"/>
+<path d="M580 220v14M573 227h14" stroke="#9fbcad" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

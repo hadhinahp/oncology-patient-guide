@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300">
+<defs>
+<g id="dg-filgrastim-flow-cell"><circle r="13" fill="#faf7f2" stroke="#c9bde3" stroke-width="2"/><path d="M-6-3a3.2 3.2 0 1 1 4.5 2.8 3.2 3.2 0 1 1 3.6 4.5 3.2 3.2 0 1 1-4.5 1.8c-2.7-.9-5.4-4.5-3.6-9.1z" fill="#5f4492"/></g>
+<g id="dg-filgrastim-flow-germ" fill="#9fbcad"><circle r="7"/><path d="M0-12v4M0 8v4M-12 0h4M8 0h4M-8-8l3 3M5 5l3 3M8-8l-3 3M-5 5l-3 3" stroke="#9fbcad" stroke-width="2.5" stroke-linecap="round"/></g>
+</defs>
+<g fill="#efeaf7"><circle cx="120" cy="112" r="88"/><circle cx="360" cy="112" r="88"/><circle cx="600" cy="112" r="88"/></g>
+<!-- 1 injection -->
+<path d="M58 168c30-14 94-14 124 0" fill="none" stroke="#c8b8a3" stroke-width="3" stroke-linecap="round"/>
+<path d="M62 176c28-10 88-10 116 0v12H62z" fill="#e9e1d6"/>
+<g transform="translate(-4 -18) rotate(60 120 100)">
+<rect x="48" y="90" width="12" height="20" rx="3" fill="#3d2670"/>
+<rect x="58" y="96" width="24" height="8" fill="#c9bde3"/>
+<rect x="80" y="84" width="8" height="32" rx="3" fill="#5f4492"/>
+<rect x="86" y="88" width="78" height="24" rx="6" fill="#faf7f2" stroke="#3d2670" stroke-opacity=".7" stroke-width="2"/>
+<rect x="122" y="92" width="38" height="16" rx="3" fill="#dcebea"/>
+<rect x="116" y="92" width="6" height="16" fill="#3d2670"/>
+<path d="M164 96h8v8h-8z" fill="#c9bde3"/>
+<path d="M172 100h22" stroke="#1f1a2b" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+</g>
+<!-- arrow -->
+<g fill="none" stroke="#967f65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M218 112h44M252 102l10 10-10 10"/><path d="M458 112h44M492 102l10 10-10 10"/></g>
+<!-- 2 bone marrow -->
+<circle cx="360" cy="112" r="66" fill="#e9e1d6"/>
+<circle cx="360" cy="112" r="66" fill="none" stroke="#c8b8a3" stroke-width="3"/>
+<circle cx="360" cy="112" r="50" fill="#faf7f2"/>
+<g fill="none" stroke="#c8b8a3" stroke-width="2"><circle cx="360" cy="112" r="44" stroke-dasharray="3 6"/></g>
+<circle cx="360" cy="112" r="38" fill="#e6b7b4"/>
+<g fill="#f6e4e3"><circle cx="346" cy="100" r="6"/><circle cx="372" cy="128" r="5"/><circle cx="344" cy="128" r="4"/></g>
+<use href="#dg-filgrastim-flow-cell" x="366" y="104"/>
+<use href="#dg-filgrastim-flow-cell" x="350" y="124" transform="scale(1)"/>
+<use href="#dg-filgrastim-flow-cell" x="410" y="58"/>
+<use href="#dg-filgrastim-flow-cell" x="428" y="84"/>
+<path d="M386 92c8-10 14-18 18-26" fill="none" stroke="#5f4492" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 5"/>
+<!-- 3 bloodstream + shield -->
+<path d="M520 70c40-16 120-16 160 0v84c-40 16-120 16-160 0z" fill="#f6e4e3"/>
+<path d="M528 82c40-10 104-10 144 0M528 142c40 10 104 10 144 0" fill="none" stroke="#e6b7b4" stroke-width="2.5" stroke-linecap="round"/>
+<use href="#dg-filgrastim-flow-cell" x="546" y="112"/>
+<use href="#dg-filgrastim-flow-cell" x="654" y="100"/>
+<use href="#dg-filgrastim-flow-cell" x="640" y="134"/>
+<path d="M600 74l34 12v26c0 26-16 44-34 52-18-8-34-26-34-52V86z" fill="#5f4492"/>
+<use href="#dg-filgrastim-flow-cell" x="600" y="112"/>
+<use href="#dg-filgrastim-flow-germ" x="560" y="40"/>
+<use href="#dg-filgrastim-flow-germ" x="660" y="44"/>
+<use href="#dg-filgrastim-flow-germ" x="676" y="180" transform="scale(1)"/>
+</svg>

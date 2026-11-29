@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<path d="M96 254c-6-104 94-172 224-172 132 0 226 72 226 176 0 104-96 160-226 160-126 0-218-60-224-164z" fill="#e2ecf4"/>
+<!-- air waves -->
+<g fill="none" stroke="#4f7fa6" stroke-width="2.5" stroke-linecap="round" stroke-opacity=".75">
+<path d="M80 150c20-12 40-12 60 0s40 12 60 0"/>
+<path d="M100 176c20-12 40-12 60 0s40 12 60 0"/>
+<path d="M80 202c14-8 28-8 42 0"/>
+</g>
+<!-- lungs -->
+<path d="M250 96v70" stroke="#a9545c" stroke-width="12" stroke-linecap="round"/>
+<path d="M250 160l-26 30M250 160l26 30" stroke="#a9545c" stroke-width="8" stroke-linecap="round"/>
+<path d="M226 176c-30-30-80 10-96 80-12 56-6 112 20 122 30 10 70-14 80-50 10-40 10-110-4-152z" fill="#e6b7b4"/>
+<path d="M274 176c30-30 80 10 96 80 12 56 6 112-20 122-30 10-70-14-80-50-10-40-10-110 4-152z" fill="#e6b7b4"/>
+<g fill="none" stroke="#a9545c" stroke-width="2.5" stroke-linecap="round" stroke-opacity=".7">
+<path d="M224 190c-16 30-30 50-50 64M210 230c-4 20-12 40-24 54M290 190c16 30 30 50 50 64M290 230c4 20 12 40 24 54"/>
+</g>
+<path d="M156 264c4-30 16-56 30-70" fill="none" stroke="#faf7f2" stroke-width="4" stroke-linecap="round" stroke-opacity=".7"/>
+<!-- spirometer -->
+<rect x="420" y="380" width="150" height="20" rx="8" fill="#3d2670"/>
+<g fill="#faf7f2" stroke="#5f4492" stroke-width="2.5">
+<rect x="430" y="230" width="36" height="150" rx="10"/>
+<rect x="477" y="230" width="36" height="150" rx="10"/>
+<rect x="524" y="230" width="36" height="150" rx="10"/>
+</g>
+<circle cx="448" cy="262" r="14" fill="#4f7fa6"/>
+<circle cx="495" cy="300" r="14" fill="#2f6f73"/>
+<circle cx="542" cy="364" r="12" fill="#a9545c"/>
+<g fill="none" stroke="#5f4492" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"><path d="M448 284v12M495 322v12"/></g>
+<path d="M570 390c40 0 40-60 20-100s-20-80 0-110" fill="none" stroke="#9cc6c4" stroke-width="10" stroke-linecap="round"/>
+<rect x="576" y="150" width="24" height="34" rx="6" fill="#2f6f73"/>
+<circle cx="120" cy="380" r="4" fill="#c9a227"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<path d="M96 262c0-104 96-176 224-176 132 0 226 70 226 178 0 102-96 158-226 158-128 0-224-58-224-160z" fill="#efeaf7"/>
+<path d="M70 400h500" stroke="#c8b8a3" stroke-width="3" stroke-linecap="round"/>
+<!-- radiotherapy gantry -->
+<circle cx="340" cy="252" r="112" fill="#c9bde3"/>
+<circle cx="340" cy="252" r="72" fill="#faf7f2"/>
+<circle cx="340" cy="252" r="92" fill="none" stroke="#efeaf7" stroke-width="2.5" stroke-dasharray="4 10" stroke-linecap="round"/>
+<rect x="322" y="132" width="36" height="26" rx="6" fill="#5f4492"/>
+<path d="M330 168l10 22 10-22" fill="#efeaf7" fill-opacity=".9"/>
+<path d="M290 364h100v36H290z" fill="#c9bde3"/>
+<rect x="232" y="250" width="216" height="18" rx="9" fill="#5f4492"/>
+<rect x="250" y="268" width="14" height="132" fill="#3d2670"/>
+<!-- IV stand -->
+<path d="M150 112v288M128 400h44" stroke="#967f65" stroke-width="5" stroke-linecap="round"/>
+<path d="M134 112h32" stroke="#967f65" stroke-width="4" stroke-linecap="round"/>
+<path d="M150 112v14" stroke="#967f65" stroke-width="3"/>
+<path d="M128 130h44v62c0 12-10 20-22 20s-22-8-22-20z" fill="#dcebea"/>
+<path d="M128 156h44v36c0 12-10 20-22 20s-22-8-22-20z" fill="#9cc6c4"/>
+<path d="M128 130h44v62c0 12-10 20-22 20s-22-8-22-20z" fill="none" stroke="#2f6f73" stroke-width="2.2"/>
+<path d="M136 138v20" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<rect x="144" y="212" width="12" height="18" rx="3" fill="#2f6f73"/>
+<path d="M150 230c0 40 30 50 44 90" fill="none" stroke="#9cc6c4" stroke-width="3" stroke-linecap="round"/>
+<!-- surgical light -->
+<path d="M530 60v60l-30 30" fill="none" stroke="#967f65" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M444 170a56 30 0 0 1 112 0z" fill="#3d2670"/>
+<ellipse cx="500" cy="170" rx="56" ry="10" fill="#faf7f2"/>
+<g fill="#e9e1d6"><circle cx="476" cy="170" r="5"/><circle cx="500" cy="170" r="5"/><circle cx="524" cy="170" r="5"/></g>
+<path d="M466 192l-14 30M500 194v34M534 192l14 30" stroke="#c9a227" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round"/>
+<!-- scalpel (abstract) -->
+<g transform="rotate(-12 510 380)">
+<rect x="448" y="376" width="74" height="10" rx="5" fill="#967f65"/>
+<path d="M522 376h22c10 0 18 4 22 10h-44z" fill="#b9d0e4"/>
+</g>
+<!-- tablets & capsules -->
+<ellipse cx="200" cy="392" rx="58" ry="10" fill="#e9e1d6"/>
+<g transform="rotate(-24 182 376)"><rect x="160" y="368" width="44" height="18" rx="9" fill="#a9545c"/><path d="M182 368h22v18h-22z" fill="#faf7f2"/><rect x="160" y="368" width="44" height="18" rx="9" fill="none" stroke="#a9545c" stroke-width="2"/></g>
+<circle cx="226" cy="384" r="12" fill="#faf7f2" stroke="#c8b8a3" stroke-width="2"/>
+<path d="M218 384h16" stroke="#c8b8a3" stroke-width="2"/>
+<circle cx="250" cy="388" r="9" fill="#e6b7b4"/>
+<circle cx="600" cy="300" r="4" fill="#c9a227"/>
+<path d="M70 200v14M63 207h14" stroke="#9fbcad" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
