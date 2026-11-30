@@ -1039,14 +1039,14 @@
     }
   }
   /* v4 head atlas (owner image s13-head.jpg, 1336 x 980 incl. white side margins added for the labels).
-     Coordinates are image pixels. Placement reviewed 30 Nov 2026 (CR-V4-13-1): hearing marker on the inner/middle-ear
-     area, trismus on the masseter as the visible stand-in for the jaw muscles and joint. */
+     Coordinates are image pixels. Placement reviewed 30 Nov 2026 (CR-V4-13-1); hearing marker moved by the owner to the ear canal, just behind the
+     visible ear (30 Nov 2026); trismus on the masseter as the visible stand-in for the jaw muscles and joint. */
   var W = 1336, NS = 'http://www.w3.org/2000/svg';
   var SITES = {
     1: { p: [[665, 482], [800, 636]], hl: [[665, 482, 48, 88, 0], [800, 636, 82, 46, -8]], lab: ['l', 600] },
     2: { p: [[732, 522]], hl: [[732, 522, 42, 108, -22]], lab: ['r', 600] },
     3: { p: [[585, 760]], hl: [[600, 745, 58, 175, -22]], lab: ['l', 805] },
-    4: { p: [[724, 378]], hl: [[722, 376, 52, 34, 0]], lab: ['l', 378] },
+    4: { p: [[588, 400]], hl: [[565, 415, 58, 100, 0]], lab: ['l', 400] },
     5: { p: [[866, 446]], hl: [[866, 446, 52, 66, 0]], lab: ['r', 446] }
   };
   function el(tag, attrs, parent) { var n = document.createElementNS(NS, tag); for (var a in attrs) n.setAttribute(a, attrs[a]); if (parent) parent.appendChild(n); return n; }
