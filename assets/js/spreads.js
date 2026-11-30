@@ -971,7 +971,7 @@
           var a = document.createElement('a');
           a.href = '#/section/12/s12-urgent';
           a.textContent = t(root.querySelector('#s12-urgent h3')) || 'Get urgent help';
-          u.appendChild(document.createTextNode(t(urgEl) + ' → '));
+          u.appendChild(document.createTextNode(t(urgEl).replace(/\.$/, '') + ' → '));
           u.appendChild(a);
           out.appendChild(u);
         }
@@ -1143,11 +1143,11 @@
       $$('[data-ref]').forEach(function (el) {
         var on = !!tag && (' ' + el.getAttribute('data-ref') + ' ').indexOf(' ' + tag + ' ') > -1;
         el.classList.toggle('is-match', on);
-        if (on && table && table.contains(el)) n += 1;
+        if (on) n += 1;
       });
       rows.forEach(function (r) { r.classList.toggle('has-match', !!r.querySelector('.is-match')); });
       if (table) table.classList.toggle('s14-has-ref', !!tag);
-      if (live) live.textContent = tag ? n + (n === 1 ? ' line' : ' lines') + ' highlighted in the table.' : 'Highlights cleared.';
+      if (live) live.textContent = tag ? n + (n === 1 ? ' item' : ' items') + ' highlighted.' : 'Highlights cleared.';
     }
     refBtns.forEach(function (b) {
       b.setAttribute('aria-pressed', 'false');

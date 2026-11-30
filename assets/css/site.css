@@ -3361,6 +3361,10 @@ body #section-10 .s10-remember__rib img { width: 30px; height: auto; display: bl
 #section-04 .s04-remember { display: inline-block; margin: 0 0 -1px 18px; padding: 4px 16px; border-radius: 10px 10px 0 0; background: var(--bk-purple); color: #fff; font-family: var(--cond); font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: 1rem; }
 #section-04 .s04-remember + .sp-tips { border-top-left-radius: 0; }
 
+/* "On this page" row holds five links (proofreading A13, 30 November 2026) */
+@media (min-width: 1280px) { #section-04 .v4-facts.c04-jump { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 760px) and (max-width: 1279px) { #section-04 .v4-facts.c04-jump li:nth-child(5) { border-left: 0; } }
+
 /* ---- s05.css ---- */
 /* Chapter 05 · Common metastasis sites of cancer */
 #section-05 .s05-mast { grid-template-columns: 1fr; padding-bottom: 12px; }
