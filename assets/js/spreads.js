@@ -240,7 +240,7 @@
       });
       var centre = board.querySelector('.c01-centre');
       function draw() {
-        if (window.innerWidth < 1280 || !centre) return;
+        if (window.innerWidth < 1440 || !centre) return;
         var br = board.getBoundingClientRect(), cr = centre.getBoundingClientRect();
         svg.setAttribute('viewBox', '0 0 ' + br.width + ' ' + br.height);
         var cx = cr.left - br.left + cr.width / 2, cy = cr.top - br.top + cr.height / 2, rx = cr.width * 0.42, ry = cr.height * 0.4;
