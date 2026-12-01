@@ -2934,6 +2934,8 @@ body #section-10 .s10-remember__rib img { width: 30px; height: auto; display: bl
   body #section-10 .s10-remember__rib img { width: 22px; }
   body #section-10 .s10-remember__ph + .s10-remember__ph::before { content: none; }
 }
+/* Ch10, Ch11: same gap under the "On this page" row as Ch12-14 (owner, 2 December 2026) */
+#section-10 .s10-half.s10-half--pt, .spread--v4 .v4-hero + .c11-strap { margin-top: 30px; }
 
 /* ---- s01.css ---- */
 /* Chapter 01 · Nurse Navigator Services: You Are Not Alone (booklet page 3) */
