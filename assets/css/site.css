@@ -1723,6 +1723,9 @@ body { background: #fff; color: var(--v4-ink); font-family: var(--v4-font); }
 .view-v4p .v4p-prompt { border-top: 5px solid #d9822b; }
 .view-v4p .v4p-prompt .v4p-warn__body p { color: var(--v4-ink); }
 .view-v4p .v4p-sec + .v4p-contact { margin-top: 28px; }
+/* safety page: cards in a row share one height, chapter link along the bottom (owner, 1 December 2026) */
+.view-v4p .v4p-warns { align-items: stretch; }
+.view-v4p .v4p-warn__body { margin-bottom: 14px; }
 
 /* =====================================================================
    v4 chapter pages: shared chapter template (breadcrumb, hero, key facts,
