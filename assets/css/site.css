@@ -1717,6 +1717,13 @@ body { background: #fff; color: var(--v4-ink); font-family: var(--v4-font); }
 .side-help > * { position: relative; z-index: 1; }
 .side-help::after { bottom: -46px; height: 84px; opacity: .55; z-index: 0; }
 
+/* Safety page summary (owner, 1 December 2026) */
+.view-v4p .v4p-er__signs { margin: 18px 0 0; }
+.view-v4p .v4p-er__signs p { margin: 0 0 6px; }
+.view-v4p .v4p-prompt { border-top: 5px solid #d9822b; }
+.view-v4p .v4p-prompt .v4p-warn__body p { color: var(--v4-ink); }
+.view-v4p .v4p-sec + .v4p-contact { margin-top: 28px; }
+
 /* =====================================================================
    v4 chapter pages: shared chapter template (breadcrumb, hero, key facts,
    cards, contact) plus per-chapter sections (.c01-… etc.).
