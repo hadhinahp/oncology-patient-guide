@@ -965,7 +965,8 @@
         var name = document.createElement('strong');
         name.textContent = t(b.querySelector('span')) + ': ';
         p.appendChild(ico); p.appendChild(name);
-        p.appendChild(document.createTextNode(kind === 'ok' ? t(okEl) : t(repEl)));
+        /* urgent colours (dusky, purple, black) show only the urgent-help line; "report" is for a pale stoma (owner, 2 Dec 2026, N7) */
+        if (!(kind === 'urgent' && urgEl)) p.appendChild(document.createTextNode(kind === 'ok' ? t(okEl) : t(repEl)));
         out.appendChild(p);
         if (kind === 'urgent' && urgEl) {
           var u = document.createElement('p');
