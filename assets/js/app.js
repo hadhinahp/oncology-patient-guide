@@ -5,6 +5,9 @@
   'use strict';
   var CFG = window.PORTAL_CONFIG || {};
   var KEY = 'kpjOnco.';
+  /* Bahasa Malaysia page (ms.html): the same script, with its few built-in messages in BM */
+  var MS = document.documentElement.lang === 'ms';
+  function L(en, ms) { return MS ? ms : en; }
   var store = {
     get: function (k, d) { try { var v = localStorage.getItem(KEY + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
     set: function (k, v) { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch (e) { /* private mode */ } }
@@ -30,7 +33,7 @@
     $$('[data-ts="down"]').forEach(function (b) { b.disabled = String(v) === '0'; });
     $$('[data-ts="up"]').forEach(function (b) { b.disabled = String(v) === '2'; });
     $$('[data-ts="reset"]').forEach(function (b) { b.setAttribute('aria-pressed', String(String(v) === '0')); });
-    var live = $('#ts-live'); if (live) live.textContent = ['Standard text size', 'Large text', 'Largest text'][+v] || '';
+    var live = $('#ts-live'); if (live) live.textContent = (MS ? ['Saiz teks biasa', 'Teks besar', 'Teks paling besar'] : ['Standard text size', 'Large text', 'Largest text'])[+v] || '';
   }
   $$('[data-ts]').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -52,11 +55,24 @@
   });
   document.addEventListener('click', closePop);
 
-  /* ---------------- Language toggle (placeholder until the Bahasa Malaysia phase) ---------------- */
+  /* ---------------- Language toggle ----------------
+     When the Bahasa Malaysia page is switched on (data-bm="on"), EN and BM open index.html / ms.html at the
+     same place in the guide, and the choice is remembered on this device only (like text size).
+     Otherwise BM shows "coming soon". */
   var bm = $('#lang-bm'), bmNote = $('#lang-note'), bmTimer;
-  if (bm && bmNote) bm.addEventListener('click', function () {
-    bmNote.hidden = false; clearTimeout(bmTimer);
-    bmTimer = setTimeout(function () { bmNote.hidden = true; }, 4000);
+  var langOn = document.documentElement.getAttribute('data-bm') === 'on';
+  if (langOn && !MS) { try { if (localStorage.getItem(KEY + 'lang') === 'ms') { location.replace('ms.html' + location.hash); return; } } catch (e) {} }
+  $$('.lang-toggle__btn').forEach(function (b) {
+    var isMs = b.getAttribute('lang') === 'ms';
+    b.setAttribute('aria-pressed', String(isMs === MS));
+    b.addEventListener('click', function () {
+      if (isMs === MS) return;
+      if (langOn) {
+        try { localStorage.setItem(KEY + 'lang', isMs ? 'ms' : 'en'); } catch (e) {}
+        location.href = (isMs ? 'ms.html' : 'index.html') + location.hash; return;
+      }
+      if (bmNote) { bmNote.hidden = false; clearTimeout(bmTimer); bmTimer = setTimeout(function () { bmNote.hidden = true; }, 4000); }
+    });
   });
 
   /* ---------------- Sidebar (sticky on desktop, drawer on smaller screens) ---------------- */
@@ -163,17 +179,17 @@
   function refreshProgressUI() {
     var v = visited();
     var sm = $('#side-meter'); if (sm) sm.style.width = Math.round(v.length / total * 100) + '%';
-    var sp = $('#side-progress'); if (sp && v.length) sp.textContent = 'You have opened ' + v.length + ' of ' + total + ' chapters.';
+    var sp = $('#side-progress'); if (sp && v.length) sp.textContent = L('You have opened ' + v.length + ' of ' + total + ' chapters.', 'Anda telah membaca ' + v.length + ' daripada ' + total + ' topik.');
     $$('[data-visited-for]').forEach(function (el) { el.hidden = v.indexOf(el.getAttribute('data-visited-for')) === -1; });
     var last = store.get('last', null), card = $('#resume-card');
     var s = sections.filter(function (x) { return x.id === last; })[0];
     if (s && card) {
       card.hidden = false;
-      $('#resume-title').textContent = 'Chapter ' + s.id + ' · ' + s.title;
-      $('#resume-meta').textContent = 'You have opened ' + v.length + ' of ' + total + ' chapters.';
+      $('#resume-title').textContent = L('Chapter ', 'Bab ') + s.id + ' · ' + s.title;
+      $('#resume-meta').textContent = L('You have opened ' + v.length + ' of ' + total + ' chapters.', 'Anda telah membaca ' + v.length + ' daripada ' + total + ' topik.');
       var ring = $('#resume-ring'); if (ring) ring.style.strokeDashoffset = String(97.4 * (1 - v.length / total));
       $('#resume-link').setAttribute('href', '#/section/' + s.id);
-      var cta = $('#cta-start'); if (cta) cta.lastChild.textContent = 'Start from the beginning';
+      var cta = $('#cta-start'); if (cta) cta.lastChild.textContent = L('Start from the beginning', 'Mula dari awal');
     }
   }
 
@@ -185,9 +201,9 @@
     var prev = sections[idx - 1], next = sections[idx + 1];
     var bp = $('#bb-prev'), bn = $('#bb-next');
     bp.setAttribute('href', prev ? '#/section/' + prev.id : '#/');
-    $('#bb-prev').lastChild.textContent = prev ? 'Previous' : 'Home';
+    $('#bb-prev').lastChild.textContent = prev ? L('Previous', 'Sebelumnya') : L('Home', 'Laman Utama');
     bn.setAttribute('href', next ? '#/section/' + next.id : '#/');
-    bn.firstChild.textContent = next ? 'Next' : 'Finish';
+    bn.firstChild.textContent = next ? L('Next', 'Seterusnya') : L('Finish', 'Selesai');
     $('#bb-pos').textContent = (idx + 1) + ' / ' + total;
   }
 
@@ -204,7 +220,7 @@
     if (hash === '#topics') {
       show($('#view-home')); setBar(-1); setCurrentChapter(null, '#/'); refreshProgressUI();
       var t = $('#topics'); t.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' }); t.focus({ preventScroll: true });
-      document.title = 'Explore by topic | ' + baseTitle; return;
+      document.title = L('Explore by topic | ', 'Terokai mengikut topik | ') + baseTitle; return;
     }
     var m = hash.match(/^#\/section\/(\d{2})(?:\/([\w-]+))?/);
     if (m) {
@@ -256,7 +272,7 @@
      The index is built in the page, from the chapter text already in the DOM (v4 spreads).
      Nothing is sent anywhere and search words are never stored (no storage, no URL). */
   var SKIP = '.callout__label, [data-enh], [data-ui], .enh-ui, .topic__num, .visually-hidden, [aria-hidden="true"], '
-    + '.v4-topline, .v4-facts-wrap, .v4-contact, [data-toc="Need guidance and support?"], script, style, template, button, h1';
+    + '.v4-topline, .v4-facts-wrap, .v4-contact, [data-toc="Need guidance and support?"], [data-toc="Perlukan bimbingan dan sokongan?"], script, style, template, button, h1';
   var BLOCK = 'p, li, td, th, dt, dd, figcaption, caption, h2, h3, h4, h5, summary, blockquote, div, section, aside, figure, details, tr, article';
   var TARGET = 'section[id], details[id], div[id], aside[id], tr[id], figure[id], li[id]';
   function norm(t) { return t.toLowerCase().replace(/[‐-―−]/g, '-').replace(/[‘’]/g, "'"); }
@@ -330,7 +346,7 @@
   function terms(raw) {
     return norm(raw).replace(/[^\w\s'-]/g, ' ').split(/\s+/).filter(function (w) { return w.length > 1; }).map(function (w) {
       w = w.replace(/lymphedema/, 'lymphoedema').replace(/^edema/, 'oedema');
-      if (w.length > 4 && /[^sui]s$/.test(w)) w = w.slice(0, -1); /* plural -> stem: drains, ports, piccs (not fibrosis, sinus) */
+      if (!MS && w.length > 4 && /[^sui]s$/.test(w)) w = w.slice(0, -1); /* plural -> stem: drains, ports, piccs (not fibrosis, sinus) */
       return w;
     }).filter(function (w, i, a) { return a.indexOf(w) === i; });
   }
@@ -379,12 +395,12 @@
     if (qClear) qClear.hidden = !q.value;
     if (!words.length) {
       if (suggest) suggest.hidden = false; if (empty) empty.hidden = true;
-      announce(raw ? 'Type at least 2 letters.' : 'Type at least 2 letters, or choose a suggestion below.');
+      announce(raw ? L('Type at least 2 letters.', 'Taip sekurang-kurangnya 2 huruf.') : L('Type at least 2 letters, or choose a suggestion below.', 'Taip sekurang-kurangnya 2 huruf, atau pilih cadangan di bawah.'));
       return;
     }
     var hits = find(words);
     if (suggest) suggest.hidden = hits.length > 0; if (empty) empty.hidden = hits.length > 0;
-    if (!hits.length) { announce('No matches for “' + raw + '”. See the tips below.'); return; }
+    if (!hits.length) { announce(L('No matches for “' + raw + '”. See the tips below.', 'Tiada padanan untuk “' + raw + '”. Lihat petua di bawah.')); return; }
     var groups = {}, gorder = [];
     hits.forEach(function (h) {
       var id = h.u.chap.id;
@@ -400,15 +416,15 @@
       sec.className = 'v4s-group';
       sec.setAttribute('aria-labelledby', 'sr-' + id);
       sec.innerHTML = '<h2 class="v4s-group__h" id="sr-' + id + '"><span class="v4s-num" aria-hidden="true">' + id + '</span><span class="v4s-group__t">'
-        + '<span class="visually-hidden">Chapter ' + id + ': </span>' + esc(g.chap.title) + '</span><span class="v4s-group__n">'
-        + g.hits.length + (g.hits.length === 1 ? ' match' : ' matches') + '</span></h2>';
+        + '<span class="visually-hidden">' + L('Chapter ', 'Bab ') + id + ': </span>' + esc(g.chap.title) + '</span><span class="v4s-group__n">'
+        + g.hits.length + (MS ? ' padanan' : (g.hits.length === 1 ? ' match' : ' matches')) + '</span></h2>';
       var ul = document.createElement('ul'); ul.className = 'v4s-list';
       g.hits.forEach(function (h, i) {
         var u = h.u, li = document.createElement('li');
         if (i >= PER_CHAPTER) li.hidden = true;
         li.innerHTML = '<a class="v4-card v4s-card" href="#/section/' + id + (u.id ? '/' + u.id : '') + '">'
-          + '<span class="v4s-card__k">Chapter ' + id + ' · ' + esc(g.chap.title) + '</span>'
-          + '<span class="v4s-card__t">' + highlight(u.head || 'Introduction', words) + '</span>'
+          + '<span class="v4s-card__k">' + L('Chapter ', 'Bab ') + id + ' · ' + esc(g.chap.title) + '</span>'
+          + '<span class="v4s-card__t">' + highlight(u.head || L('Introduction', 'Pengenalan'), words) + '</span>'
           + '<span class="v4s-card__s">' + highlight(snippet(u, words), words) + '</span>'
           + '<span class="v4s-card__go" aria-hidden="true"><svg class="icon"><use href="#i-right"/></svg></span></a>';
         ul.appendChild(li);
@@ -417,7 +433,7 @@
       if (g.hits.length > PER_CHAPTER) {
         var more = document.createElement('button');
         more.type = 'button'; more.className = 'v4s-more';
-        more.textContent = 'Show ' + (g.hits.length - PER_CHAPTER) + ' more in Chapter ' + id;
+        more.textContent = L('Show ' + (g.hits.length - PER_CHAPTER) + ' more in Chapter ' + id, 'Tunjukkan ' + (g.hits.length - PER_CHAPTER) + ' lagi dalam Bab ' + id);
         more.addEventListener('click', function () {
           var hidden = $$('li[hidden]', ul); hidden.forEach(function (x) { x.hidden = false; });
           more.parentNode.removeChild(more); var a = hidden[0] && $('a', hidden[0]); if (a) a.focus();
@@ -427,7 +443,7 @@
       frag.appendChild(sec);
     });
     results.appendChild(frag);
-    announce(hits.length + (hits.length === 1 ? ' match' : ' matches') + ' in ' + gorder.length + (gorder.length === 1 ? ' chapter' : ' chapters') + ' for “' + raw + '”.');
+    announce(MS ? hits.length + ' padanan dalam ' + gorder.length + ' bab untuk “' + raw + '”.' : hits.length + (hits.length === 1 ? ' match' : ' matches') + ' in ' + gorder.length + (gorder.length === 1 ? ' chapter' : ' chapters') + ' for “' + raw + '”.');
   }
   q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(runSearch, 150); });
   var sForm = $('#search-form');
@@ -503,11 +519,11 @@
   if (clr) clr.addEventListener('click', function () {
     try { localStorage.removeItem(KEY + 'visited'); localStorage.removeItem(KEY + 'last'); } catch (e) {}
     setText('0'); /* the privacy note promises text size is cleared too */
-    try { localStorage.removeItem(KEY + 'text'); } catch (e) {}
+    try { localStorage.removeItem(KEY + 'text'); localStorage.removeItem(KEY + 'lang'); } catch (e) {}
     var card = $('#resume-card'); if (card) card.hidden = true;
-    var cta = $('#cta-start'); if (cta) cta.lastChild.textContent = 'Start reading the guide';
+    var cta = $('#cta-start'); if (cta) cta.lastChild.textContent = L('Start reading the guide', 'Mula membaca panduan');
     refreshProgressUI();
-    $('#clear-msg').textContent = 'Your reading progress and text size have been cleared.';
+    $('#clear-msg').textContent = L('Your reading progress and text size have been cleared.', 'Kemajuan bacaan dan saiz teks anda telah dipadamkan.');
   });
 
   /* ---------------- Start ---------------- */

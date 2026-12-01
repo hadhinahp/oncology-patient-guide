@@ -89,14 +89,15 @@
     var nav = document.createElement('div');
     nav.className = 'sp-stepnav';
     nav.setAttribute('data-ui', '');
-    nav.innerHTML = '<button type="button" data-d="-1">Previous</button><span class="sp-stepnav__count" aria-live="polite"></span><button type="button" data-d="1">Next step</button>';
+    var MSk = document.documentElement.lang === 'ms';
+    nav.innerHTML = '<button type="button" data-d="-1">' + (MSk ? 'Sebelumnya' : 'Previous') + '</button><span class="sp-stepnav__count" aria-live="polite"></span><button type="button" data-d="1">' + (MSk ? 'Langkah seterusnya' : 'Next step') + '</button>';
     root.appendChild(nav);
     var cur = 0, count = nav.querySelector('.sp-stepnav__count');
     var bp = nav.querySelector('[data-d="-1"]'), bn = nav.querySelector('[data-d="1"]');
     function go(i, scroll) {
       cur = Math.max(0, Math.min(items.length - 1, i));
       items.forEach(function (s, j) { s.classList.toggle('is-on', j === cur); if (j === cur) s.setAttribute('aria-current', 'step'); else s.removeAttribute('aria-current'); });
-      count.textContent = 'Step ' + (cur + 1) + ' of ' + items.length;
+      count.textContent = (MSk ? 'Langkah ' + (cur + 1) + ' daripada ' : 'Step ' + (cur + 1) + ' of ') + items.length;
       bp.disabled = cur === 0; bn.disabled = cur === items.length - 1;
       root.dispatchEvent(new CustomEvent('kit:step', { detail: { index: cur } }));
       if (scroll && items[cur].scrollIntoView && window.innerWidth < 760) items[cur].scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
@@ -761,12 +762,13 @@
       tools.className = 's09-tools';
       tools.setAttribute('data-ui', '');
       tools.setAttribute('role', 'group');
-      tools.setAttribute('aria-label', 'Highlight agents by route');
-      tools.innerHTML = '<span class="s09-tools__k">Highlight:</span>' +
-        '<button type="button" data-route="all">All agents</button>' +
+      tools.setAttribute('aria-label', document.documentElement.lang === 'ms' ? 'Serlahkan ubat mengikut cara pemberian' : 'Highlight agents by route');
+      var MSx = document.documentElement.lang === 'ms';
+      tools.innerHTML = '<span class="s09-tools__k">' + (MSx ? 'Serlahkan:' : 'Highlight:') + '</span>' +
+        '<button type="button" data-route="all">' + (MSx ? 'Semua ubat' : 'All agents') + '</button>' +
         '<button type="button" data-route="iv">IV</button>' +
         '<button type="button" data-route="sc">SC</button>' +
-        '<p class="s09-tools__hint">Choose a card to highlight the same agent in the tables below.</p>';
+        '<p class="s09-tools__hint">' + (MSx ? 'Pilih kad untuk menyerlahkan ubat yang sama dalam jadual di bawah.' : 'Choose a card to highlight the same agent in the tables below.') + '</p>';
       grid.parentNode.insertBefore(tools, grid);
       var rbtns = Array.prototype.slice.call(tools.querySelectorAll('button'));
 
@@ -783,8 +785,8 @@
         b.setAttribute('data-ui', '');
         b.setAttribute('aria-pressed', 'false');
         var name = (c.querySelector('h3') || {}).textContent || '';
-        b.textContent = 'Highlight in tables';
-        b.setAttribute('aria-label', 'Highlight ' + name + ' in the tables');
+        b.textContent = document.documentElement.lang === 'ms' ? 'Serlahkan dalam jadual' : 'Highlight in tables';
+        b.setAttribute('aria-label', MSx ? 'Serlahkan ' + name + ' dalam jadual' : 'Highlight ' + name + ' in the tables');
         b.addEventListener('click', function () { pick(state.agent === c.getAttribute('data-agent') ? null : c.getAttribute('data-agent'), name); });
         c.appendChild(b);
         return b;
@@ -814,14 +816,14 @@
         state.agent = agent;
         if (agent && state.route !== 'all' && routeOf(agent) !== state.route) state.route = 'all';
         apply();
-        live.textContent = agent ? (name + ' highlighted') : 'Highlight cleared';
+        live.textContent = document.documentElement.lang === 'ms' ? (agent ? (name + ' diserlahkan') : 'Serlahan dikosongkan') : (agent ? (name + ' highlighted') : 'Highlight cleared');
       }
       rbtns.forEach(function (b) {
         b.addEventListener('click', function () {
           state.route = b.getAttribute('data-route');
           state.agent = null;
           apply();
-          live.textContent = b.textContent + ' highlighted';
+          live.textContent = b.textContent + (MSx ? ' diserlahkan' : ' highlighted');
         });
       });
       rows.forEach(function (r) {
@@ -879,7 +881,7 @@
       var hint = document.createElement('p');
       hint.className = 's10-parthint';
       hint.setAttribute('data-ui', '');
-      hint.textContent = 'Tap a body area to see where it is mentioned in the early warning signs.';
+      hint.textContent = document.documentElement.lang === 'ms' ? 'Tekan bahagian badan untuk melihat di mana ia disebut dalam tanda amaran awal.' : 'Tap a body area to see where it is mentioned in the early warning signs.';
       row.parentNode.insertBefore(hint, row.nextSibling);
       var live = document.createElement('p');
       live.className = 'visually-hidden';
@@ -910,7 +912,7 @@
           li.classList.toggle('is-on', on);
           if (on) n += 1;
         });
-        if (!part) { live.textContent = 'Highlight cleared'; return; }
+        if (!part) { live.textContent = document.documentElement.lang === 'ms' ? 'Serlahan dikosongkan' : 'Highlight cleared'; return; }
         var img = sec.querySelector('.s10-partbtn[data-part="' + part + '"] img');
         var name = img ? img.getAttribute('alt') : part;
         live.textContent = n ? (name + ': ' + n + ' highlighted in early warning signs') : (name + ': not named in early warning signs');
@@ -1147,7 +1149,7 @@
       });
       rows.forEach(function (r) { r.classList.toggle('has-match', !!r.querySelector('.is-match')); });
       if (table) table.classList.toggle('s14-has-ref', !!tag);
-      if (live) live.textContent = tag ? n + (n === 1 ? ' item' : ' items') + ' highlighted.' : 'Highlights cleared.';
+      if (live) live.textContent = document.documentElement.lang === 'ms' ? (tag ? n + ' perkara diserlahkan.' : 'Serlahan dikosongkan.') : (tag ? n + (n === 1 ? ' item' : ' items') + ' highlighted.' : 'Highlights cleared.');
     }
     refBtns.forEach(function (b) {
       b.setAttribute('aria-pressed', 'false');

@@ -2919,7 +2919,12 @@ body #section-10 .s10-remember__heart .icon { width: 30px; height: 30px; color: 
 body #section-10 .s10-remember__rib img { width: 30px; height: auto; display: block; }
 @media (max-width: 640px) {
   body #section-10 .s10-remember { padding: 20px 18px; }
-  body #section-10 .s10-remember__ph { display: block; font-size: 1.2rem; }
+  body #section-10 .s10-remember__ph { display: block; font-size: 1.2rem; white-space: normal; }
+  /* phones: smaller discs so the phrases have room (longer in BM); never wider than the screen */
+  body #section-10 .s10-remember { gap: 10px; }
+  body #section-10 .s10-remember__heart, body #section-10 .s10-remember__rib { width: 44px; height: 44px; }
+  body #section-10 .s10-remember__heart .icon { width: 22px; height: 22px; }
+  body #section-10 .s10-remember__rib img { width: 22px; }
   body #section-10 .s10-remember__ph + .s10-remember__ph::before { content: none; }
 }
 
