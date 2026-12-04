@@ -4,6 +4,6 @@ window.PORTAL_CONFIG={
  "enabledTools": [],
  "internal": false,
  "contactTelLink": "+6072253000",
- "build": "2026-12-02"
+ "build": "2026-12-04"
 };
 (function(){var d=document.documentElement;d.className=d.className.replace('no-js','js');try{var t=localStorage.getItem('kpjOnco.text');if(t)d.setAttribute('data-text',t)}catch(e){}})();

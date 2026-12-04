@@ -1731,6 +1731,12 @@ body { background: #fff; color: var(--v4-ink); font-family: var(--v4-font); }
 .view-v4p .v4p-contact .v4-contact__phones { grid-row: auto; align-items: center !important; }
 .view-v4p .v4p-contact .v4-contact__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 1099px) { .view-v4p .v4p-contact .v4-contact__list { grid-template-columns: minmax(0, 1fr); } }
+/* Public pages: the invisible "updated wording" marker must not split a sentence into columns inside flex/grid
+   list items (e.g. Ch06 warning signs); the internal preview keeps its highlight (QA 4 December 2026) */
+html[data-build="public"] .amend { display: contents; }
+/* contact card: the Emergency Line number may move to its own line instead of running under the e-mail box (QA 4 December 2026) */
+.v4-contact__phones .is-er .v4-contact__num { white-space: normal; min-width: 0; }
+.v4-contact__phones .is-er .v4-contact__num a { white-space: nowrap; }
 
 /* =====================================================================
    v4 chapter pages: shared chapter template (breadcrumb, hero, key facts,
