@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<path d="M96 254c-6-104 94-172 224-172 132 0 226 72 226 176 0 104-96 160-226 160-126 0-218-60-224-164z" fill="#e3ece6"/>
+<path d="M90 420c80 0 140-20 150-70s-60-70-40-120 120-40 200-40 160-30 170-90" fill="none" stroke="#e9e1d6" stroke-width="44" stroke-linecap="round"/>
+<path d="M90 420c80 0 140-20 150-70s-60-70-40-120 120-40 200-40 160-30 170-90" fill="none" stroke="#faf7f2" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 12"/>
+<!-- checkpoints -->
+<g fill="#faf7f2" stroke="#4f7564" stroke-width="3">
+<circle cx="214" cy="380" r="30"/><circle cx="204" cy="250" r="30"/><circle cx="380" cy="190" r="30"/><circle cx="540" cy="150" r="30"/>
+</g>
+<!-- stethoscope -->
+<g transform="translate(214 380)" fill="none" stroke="#2f6f73" stroke-width="3" stroke-linecap="round">
+<path d="M-10-16v10a10 10 0 0 0 20 0v-10"/><path d="M0 4v6a8 8 0 0 0 16 0V2"/><circle cx="16" cy="-2" r="4" fill="#9cc6c4"/>
+</g>
+<!-- clipboard -->
+<g transform="translate(204 250)">
+<rect x="-12" y="-15" width="24" height="31" rx="3" fill="#c8b8a3"/><rect x="-8" y="-10" width="16" height="22" fill="#faf7f2"/><rect x="-5" y="-18" width="10" height="6" rx="2" fill="#5f4492"/>
+<path d="M-4-3h8M-4 3h6" stroke="#5f4492" stroke-width="2" stroke-linecap="round"/>
+</g>
+<!-- ear -->
+<g transform="translate(380 190)" fill="none" stroke="#a9545c" stroke-width="3" stroke-linecap="round">
+<path d="M-8 6c0-14 2-22 10-22s12 6 12 12c0 8-8 10-8 16 0 6-6 8-10 4"/><path d="M-1-3c0-5 2-7 5-7s4 3 4 5"/>
+</g>
+<!-- tooth -->
+<g transform="translate(540 150)">
+<path d="M-12-10c0-8 8-10 12-6 4-4 12-2 12 6 0 8-2 10-4 22-1 6-5 6-6 0l-2-10-2 10c-1 6-5 6-6 0-2-12-4-14-4-22z" fill="#faf7f2" stroke="#4f7fa6" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+<!-- start and end -->
+<circle cx="90" cy="420" r="10" fill="#4f7564"/>
+<path d="M560 60v-34" stroke="#3d2670" stroke-width="3" stroke-linecap="round"/>
+<path d="M560 26h28l-8 9 8 9h-28z" fill="#c9a227"/>
+<circle cx="560" cy="60" r="8" fill="#3d2670"/>
+<circle cx="470" cy="330" r="4" fill="#c9a227"/>
+<g fill="#9fbcad"><path d="M460 400c-10 4-16 16-12 26 10-4 16-14 12-26z"/><path d="M490 410c-4 10 0 20 10 24 4-10 0-20-10-24z" fill="#4f7564"/></g>
+</svg>

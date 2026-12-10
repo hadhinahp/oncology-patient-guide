@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<path d="M92 260c-6-106 92-178 224-178 136 0 232 70 232 178 0 106-96 162-232 162-126 0-218-58-224-162z" fill="#e3ece6"/>
+<!-- house outline -->
+<path d="M150 420V214L320 92l170 122v206" fill="#faf7f2"/>
+<path d="M150 420V214L320 92l170 122v206" fill="none" stroke="#967f65" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 236L320 92l200 144" fill="none" stroke="#4f7564" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 420h440" stroke="#c8b8a3" stroke-width="3" stroke-linecap="round"/>
+<!-- sink & tap -->
+<path d="M210 322h220v20c0 30-30 50-60 50h-100c-30 0-60-20-60-50z" fill="#b9d0e4"/>
+<rect x="198" y="314" width="244" height="14" rx="7" fill="#4f7fa6"/>
+<path d="M308 314v-86c0-16 12-26 28-26h20c10 0 16 6 16 14v10" fill="none" stroke="#3d2670" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M296 226h24" stroke="#3d2670" stroke-width="8" stroke-linecap="round"/>
+<path d="M372 240v40" stroke="#b9d0e4" stroke-width="10" stroke-linecap="round"/>
+<g fill="#4f7fa6"><circle cx="366" cy="300" r="3"/><circle cx="382" cy="306" r="2.5"/></g>
+<!-- hands -->
+<path d="M300 276c14-10 40-12 60-6l26 8c8 3 6 14-2 12l-16-3c8 6 6 16-2 16-20 0-40 2-60-4z" fill="#d9a27b"/>
+<path d="M446 278c-14-10-40-12-60-6l-24 6c-8 3-6 14 2 12l16-3c-8 6-6 16 2 16 20 0 40 2 60-4z" fill="#a86f4c"/>
+<path d="M260 270h44l2 32h-46z" fill="#c9bde3"/>
+<path d="M444 270h40v32h-40z" fill="#c9bde3"/>
+<g fill="#faf7f2" stroke="#b9d0e4" stroke-width="2"><circle cx="346" cy="262" r="8"/><circle cx="396" cy="256" r="6"/><circle cx="364" cy="248" r="5"/><circle cx="410" cy="240" r="4"/></g>
+<!-- shield -->
+<path d="M432 118l50 16v38c0 36-22 60-50 72-28-12-50-36-50-72v-38z" fill="#4f7564"/>
+<path d="M412 172l14 14 26-28" fill="none" stroke="#faf7f2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- plant -->
+<path d="M184 420l-6-50h52l-6 50z" fill="#c8b8a3"/>
+<g fill="none" stroke="#1f1a2b" stroke-opacity=".75" stroke-width="2.2" stroke-linecap="round"><path d="M204 370c0-40 6-70 20-96M204 340c-10-14-24-20-38-18M208 314c8-10 20-14 32-10"/></g>
+<g><path d="M224 274c-12 4-18 18-14 30 12-4 18-16 14-30z" fill="#9fbcad"/><path d="M166 322c8-12 24-14 34-6-8 10-24 12-34 6z" fill="#4f7564"/><path d="M240 304c-6 10-18 16-28 10 6-10 18-14 28-10z" fill="#9fbcad"/></g>
+<circle cx="540" cy="150" r="4" fill="#c9a227"/>
+</svg>

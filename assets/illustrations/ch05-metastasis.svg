@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<path d="M110 250c-6-106 92-176 214-176 126 0 214 74 214 178 0 104-92 160-218 160-118 0-204-58-210-162z" fill="#efeaf7"/>
+<!-- body silhouette -->
+<circle cx="320" cy="96" r="34" fill="#faf7f2" stroke="#c9bde3" stroke-width="3"/>
+<path d="M320 136c-50 0-86 14-96 44l-24 120c-2 12 14 16 18 4l22-90 4 120-6 120h44l14-110h48l14 110h44l-6-120 4-120 22 90c4 12 20 8 18-4l-24-120c-10-30-46-44-96-44z" fill="#faf7f2" stroke="#c9bde3" stroke-width="3" stroke-linejoin="round"/>
+<!-- network lines -->
+<g fill="none" stroke="#5f4492" stroke-width="2" stroke-linecap="round" stroke-opacity=".55" stroke-dasharray="2 6">
+<path d="M300 250c-20-50-10-110 20-150"/>
+<path d="M300 250c40-20 60-50 50-90"/>
+<path d="M300 250c-40 30-50 80-40 150"/>
+<path d="M300 250c40 30 60 80 50 160"/>
+<path d="M300 250c-30-10-60 0-80 30"/>
+</g>
+<!-- primary node glow -->
+<circle cx="300" cy="250" r="40" fill="#e6b7b4" fill-opacity=".35"/>
+<circle cx="300" cy="250" r="25" fill="#e6b7b4" fill-opacity=".6"/>
+<circle cx="300" cy="250" r="12" fill="#a9545c"/>
+<!-- distant nodes -->
+<g fill="#faf7f2" stroke="#2f6f73" stroke-width="2.5">
+<circle cx="320" cy="100" r="9"/><circle cx="350" cy="160" r="9"/><circle cx="260" cy="400" r="9"/><circle cx="350" cy="410" r="9"/><circle cx="220" cy="280" r="9"/>
+</g>
+<g fill="#2f6f73"><circle cx="320" cy="100" r="3.5"/><circle cx="350" cy="160" r="3.5"/><circle cx="260" cy="400" r="3.5"/><circle cx="350" cy="410" r="3.5"/><circle cx="220" cy="280" r="3.5"/></g>
+<g fill="#c9bde3"><circle cx="470" cy="140" r="5"/><circle cx="500" cy="200" r="3"/><circle cx="150" cy="180" r="4"/><circle cx="170" cy="360" r="3"/></g>
+<circle cx="520" cy="320" r="4" fill="#c9a227"/>
+</svg>

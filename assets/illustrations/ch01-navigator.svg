@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<path d="M100 270c-8-110 90-182 220-182 128 0 226 70 226 176 0 104-90 164-226 164-130 0-212-58-220-158z" fill="#efeaf7"/>
+<path d="M60 424c140-20 380-20 520 0-140 14-380 14-520 0z" fill="#e9e1d6"/>
+<!-- caregiver (behind chair) -->
+<g>
+<path d="M466 300h18l-2 112h-16zM488 300h18l2 112h-16z" fill="#967f65"/>
+<path d="M462 410h20v8h-26q0-6 6-8zM492 410h20q6 2 6 8h-26z" fill="#1f1a2b"/>
+<rect x="473" y="176" width="14" height="20" fill="#a86f4c"/>
+<path d="M450 206q30-12 60 0l10 116q-40 8-80 0z" fill="#e6b7b4"/>
+<path d="M472 200l8 14 8-14" fill="none" stroke="#a9545c" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M506 214l8 50 2 38" fill="none" stroke="#e6b7b4" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="516" cy="304" r="7" fill="#a86f4c"/>
+<path d="M496 160c10 12 10 34 2 56" fill="none" stroke="#1f1a2b" stroke-width="9" stroke-linecap="round"/>
+<circle cx="480" cy="162" r="20" fill="#a86f4c"/>
+<path d="M460 164a20 20 0 0 1 40-4c-6-8-14-10-22-8-8 2-14 6-18 12z" fill="#1f1a2b"/>
+</g>
+<!-- chair -->
+<rect x="420" y="214" width="36" height="134" rx="16" fill="#4f7564"/>
+<rect x="326" y="336" width="8" height="84" rx="3" fill="#967f65"/>
+<rect x="436" y="336" width="8" height="84" rx="3" fill="#967f65"/>
+<rect x="314" y="304" width="144" height="34" rx="12" fill="#4f7564"/>
+<path d="M326 312h110" stroke="#9fbcad" stroke-width="2.5" stroke-linecap="round"/>
+<!-- patient seated, older man -->
+<g>
+<rect x="336" y="282" width="78" height="28" rx="12" fill="#3d2670"/>
+<rect x="334" y="296" width="26" height="116" rx="10" fill="#3d2670"/>
+<path d="M322 404h40v14h-48q0-10 8-14z" fill="#1f1a2b"/>
+<rect x="398" y="184" width="14" height="24" fill="#f1c9a5"/>
+<path d="M380 210q24-10 48 0l4 92q-28 8-56 0z" fill="#a9545c"/>
+<path d="M392 236l26 0M390 262h30" stroke="#e6b7b4" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M394 214l-8 26" stroke="#a9545c" stroke-width="18" stroke-linecap="round"/>
+<path d="M386 240l-12 40-20 10" fill="none" stroke="#f1c9a5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="404" cy="178" r="21" fill="#f1c9a5"/>
+<circle cx="384" cy="182" r="4.5" fill="#f1c9a5"/>
+<path d="M386 172c4-16 22-22 34-14 8 6 8 18 6 26-4-8-12-12-20-12-8 0-14 0-20 0z" fill="#c8b8a3"/>
+<path d="M386 186c4 1 8 1 10-1" fill="none" stroke="#1f1a2b" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+</g>
+<!-- nurse in hijab -->
+<g>
+<path d="M182 300h18l-2 112h-16zM204 300h18l4 112h-16z" fill="#4f7fa6"/>
+<path d="M178 410h22v8h-28q0-6 6-8zM210 410h20q8 2 8 8h-28z" fill="#faf7f2"/>
+<path d="M168 206q32-12 64 0l8 98q-40 8-80 0z" fill="#4f7fa6"/>
+<path d="M202 214v84" stroke="#1f1a2b" stroke-opacity=".2" stroke-width="2"/>
+<path d="M174 214l-6 46q2 14 22 18" fill="none" stroke="#4f7fa6" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M228 214l12 40q2 12-10 22" fill="none" stroke="#4f7fa6" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(-10 226 264)">
+<rect x="206" y="236" width="42" height="54" rx="5" fill="#c8b8a3"/>
+<rect x="211" y="244" width="32" height="40" rx="2" fill="#faf7f2"/>
+<rect x="219" y="232" width="16" height="9" rx="3" fill="#5f4492"/>
+<path d="M216 254h20M216 262h14M216 270h18" stroke="#9fbcad" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<circle cx="194" cy="280" r="7" fill="#d9a27b"/>
+<circle cx="230" cy="276" r="7" fill="#d9a27b"/>
+<path d="M200 132c-22 0-30 16-28 36 1 14-6 26-18 38 20 12 72 12 92 0-12-12-19-24-18-38 2-20-6-36-28-36z" fill="#2a1a57"/>
+<ellipse cx="204" cy="164" rx="13" ry="17" fill="#d9a27b"/>
+<path d="M188 194c8 8 26 8 34 0" fill="none" stroke="#faf7f2" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path d="M456 214l-22 26-8-16" fill="none" stroke="#e6b7b4" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="424" cy="220" r="7" fill="#a86f4c"/>
+<!-- heart motif -->
+<path d="M300 118c-8-12-28-8-26 8 2 14 26 26 26 26s24-12 26-26c2-16-18-20-26-8z" fill="#e6b7b4"/>
+<path d="M336 96c-4-6-14-4-13 4 1 7 13 13 13 13s12-6 13-13c1-8-9-10-13-4z" fill="none" stroke="#a9545c" stroke-width="2.2" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f1a2b" stroke-opacity=".75" stroke-width="2.2" stroke-linecap="round"><path d="M110 422c-2-30 4-54 16-72M116 392c-10-8-22-10-32-6"/></g>
+<g fill="#9fbcad"><path d="M126 350c-10 2-16 12-14 22 10-2 16-12 14-22z"/><path d="M84 386c6-8 18-10 26-4-6 8-18 10-26 4z" fill="#4f7564"/></g>
+<circle cx="560" cy="200" r="4" fill="#c9a227"/>
+</svg>

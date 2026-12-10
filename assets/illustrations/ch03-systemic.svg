@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<defs>
+<g id="ch03-cell"><circle r="14" fill="#faf7f2" stroke="#e6b7b4" stroke-width="2.5"/><circle cx="2" cy="-1" r="5" fill="#a9545c"/></g>
+<g id="ch03-mol" fill="none" stroke="#5f4492" stroke-width="2.2" stroke-linejoin="round"><path d="M0-14l12 7v14L0 14l-12-7V-7z"/><path d="M12-7l12-7M0 14v12" stroke-linecap="round"/><circle cx="26" cy="-15" r="3.5" fill="#c9bde3"/><circle cx="0" cy="29" r="3.5" fill="#c9bde3"/></g>
+</defs>
+<path d="M90 250c-6-104 90-170 222-170 136 0 236 66 236 172 0 110-104 156-240 156-122 0-212-54-218-158z" fill="#f6e4e3"/>
+<!-- circulation -->
+<g fill="none" stroke-linecap="round">
+<path d="M150 300c80-70 150 40 240-20s120-90 200-40" stroke="#e6b7b4" stroke-width="30"/>
+<path d="M150 300c80-70 150 40 240-20s120-90 200-40" stroke="#a9545c" stroke-width="2.5" stroke-opacity=".6"/>
+<path d="M120 380c90-50 170 20 260-10s150-40 220-10" stroke="#c9bde3" stroke-width="24"/>
+<path d="M120 380c90-50 170 20 260-10s150-40 220-10" stroke="#5f4492" stroke-width="2.2" stroke-opacity=".45"/>
+</g>
+<use href="#ch03-cell" x="232" y="288"/>
+<use href="#ch03-cell" x="330" y="306"/>
+<use href="#ch03-cell" x="470" y="240"/>
+<use href="#ch03-cell" x="548" y="236"/>
+<g fill="#5f4492"><circle cx="210" cy="356" r="6"/><circle cx="300" cy="374" r="5"/><circle cx="420" cy="360" r="6"/><circle cx="520" cy="356" r="5"/></g>
+<!-- IV bag -->
+<path d="M150 84v18" stroke="#967f65" stroke-width="3" stroke-linecap="round"/>
+<path d="M118 102h64v92c0 16-14 28-32 28s-32-12-32-28z" fill="#faf7f2"/>
+<path d="M118 140h64v54c0 16-14 28-32 28s-32-12-32-28z" fill="#9cc6c4"/>
+<path d="M118 102h64v92c0 16-14 28-32 28s-32-12-32-28z" fill="none" stroke="#2f6f73" stroke-width="2.2"/>
+<path d="M128 112v24" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M134 160h32M134 172h22" stroke="#2f6f73" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="143" y="222" width="14" height="22" rx="3" fill="#2f6f73"/>
+<path d="M150 252c-3 4-5 7-5 9a5 5 0 0 0 10 0c0-2-2-5-5-9z" fill="#2f6f73"/>
+<path d="M150 266c0 20 0 28 4 34" fill="none" stroke="#2f6f73" stroke-width="3" stroke-linecap="round"/>
+<use href="#ch03-mol" x="420" y="140"/>
+<use href="#ch03-mol" x="290" y="170" transform="scale(1)"/>
+<use href="#ch03-mol" transform="translate(540 380) scale(.8)"/>
+<circle cx="560" cy="150" r="4" fill="#c9a227"/>
+<path d="M230 110v14M223 117h14" stroke="#9fbcad" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

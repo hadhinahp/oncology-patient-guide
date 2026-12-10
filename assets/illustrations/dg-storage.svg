@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200">
+<g fill="#efeaf7"><circle cx="90" cy="100" r="76"/><circle cx="270" cy="100" r="76"/><circle cx="450" cy="100" r="76"/><circle cx="630" cy="100" r="76"/></g>
+<!-- fridge + thermometer -->
+<rect x="54" y="42" width="56" height="118" rx="10" fill="#faf7f2" stroke="#3d2670" stroke-width="2.5"/>
+<path d="M54 84h56" stroke="#3d2670" stroke-width="2.5"/>
+<path d="M64 58v14M64 96v24" stroke="#5f4492" stroke-width="4" stroke-linecap="round"/>
+<rect x="118" y="54" width="16" height="84" rx="8" fill="#faf7f2" stroke="#3d2670" stroke-width="2.5"/>
+<circle cx="126" cy="144" r="12" fill="#2f6f73" stroke="#3d2670" stroke-width="2.5"/>
+<rect x="122" y="104" width="8" height="34" fill="#2f6f73"/>
+<rect x="114" y="98" width="24" height="16" rx="3" fill="#9cc6c4" fill-opacity=".7"/>
+<path d="M140 98h6M140 114h6" stroke="#2f6f73" stroke-width="2.5" stroke-linecap="round"/>
+<!-- no freeze -->
+<g stroke="#4f7fa6" stroke-width="4" stroke-linecap="round" fill="none" transform="translate(270 100)">
+<path d="M0-42v84M-36-21l72 42M-36 21l72-42"/>
+<path d="M-8-34l8 8 8-8M-8 34l8-8 8 8M-33-9l11-3-3-11M33 9l-11 3 3 11M-33 9l11 3-3 11M33-9l-11-3 3-11"/>
+</g>
+<circle cx="270" cy="100" r="56" fill="none" stroke="#a9545c" stroke-width="7"/>
+<path d="M230 60l80 80" stroke="#a9545c" stroke-width="7" stroke-linecap="round"/>
+<!-- box, light blocked -->
+<g transform="translate(450 100)">
+<path d="M-40 0l40-16 40 16v44l-40 16-40-16z" fill="#c8b8a3"/>
+<path d="M0 16l40-16v44l-40 16z" fill="#967f65"/>
+<path d="M-40 0l40-16 40 16-40 16z" fill="#e9e1d6"/>
+<path d="M-20-8l40 16" stroke="#967f65" stroke-width="2.5"/>
+<g transform="translate(-34 -46)">
+<circle r="13" fill="#c9a227"/>
+<g stroke="#c9a227" stroke-width="3" stroke-linecap="round"><path d="M0-24v-5M0 24v5M-24 0h-5M24 0h5M-17-17l-4-4M17 17l4 4M17-17l4-4M-17 17l-4 4"/></g>
+</g>
+<path d="M-62-24l40-40" stroke="#a9545c" stroke-width="5" stroke-linecap="round"/>
+</g>
+<!-- child lock -->
+<g transform="translate(630 104)">
+<path d="M-20-14v-14a20 20 0 0 1 40 0v14" fill="none" stroke="#3d2670" stroke-width="7" stroke-linecap="round"/>
+<rect x="-32" y="-16" width="64" height="54" rx="10" fill="#5f4492"/>
+<circle cx="0" cy="6" r="7" fill="#efeaf7"/>
+<path d="M0 10v14" stroke="#efeaf7" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(44 18)"><circle cy="-14" r="6" fill="#e6b7b4"/><path d="M-8 14c0-12 3-20 8-20s8 8 8 20z" fill="#e6b7b4"/></g>
+</g>
+</svg>

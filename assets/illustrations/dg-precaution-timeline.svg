@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240">
+<g fill="#f6e4e3"><circle cx="190" cy="70" r="40"/><circle cx="320" cy="70" r="40"/><circle cx="450" cy="70" r="40"/><circle cx="580" cy="70" r="40"/></g>
+<!-- gloves -->
+<g transform="translate(190 70)">
+<path d="M-16 24v-22l-8-10c-3-4 2-9 6-6l6 6v-20c0-5 7-5 7 0v14-20c0-5 7-5 7 0v20-16c0-5 7-5 7 0v18-12c0-5 7-5 7 0v26c0 10-6 18-14 22z" fill="#9cc6c4" stroke="#2f6f73" stroke-width="2" stroke-linejoin="round"/>
+<path d="M-16 24h16" stroke="#2f6f73" stroke-width="2" stroke-linecap="round"/>
+<rect x="-18" y="22" width="22" height="8" rx="2" fill="#2f6f73"/>
+</g>
+<!-- toilet, lid closed -->
+<g transform="translate(320 70)" stroke="#3d2670" stroke-width="2" stroke-linejoin="round">
+<rect x="-20" y="-28" width="14" height="32" rx="3" fill="#c9bde3"/>
+<path d="M-8 -2h30c0 14-8 22-18 24l2 8h-16l2-8c-4-2-6-8-6-12z" fill="#faf7f2"/>
+<path d="M-8 -6h30v5h-30z" fill="#5f4492"/>
+<path d="M-6 -6l4-16" stroke-linecap="round" fill="none"/>
+</g>
+<!-- laundry -->
+<g transform="translate(450 70)" stroke="#2f6f73" stroke-width="2">
+<rect x="-22" y="-26" width="44" height="52" rx="6" fill="#faf7f2"/>
+<path d="M-22-14h44" fill="none"/>
+<circle cx="0" cy="6" r="13" fill="#dcebea"/>
+<path d="M-9 8c4-4 8 4 12 0s6-2 6-2" fill="none" stroke-linecap="round"/>
+<circle cx="-14" cy="-20" r="2" fill="#2f6f73" stroke="none"/><circle cx="-7" cy="-20" r="2" fill="#2f6f73" stroke="none"/>
+</g>
+<!-- couple / heart -->
+<g transform="translate(580 70)">
+<circle cx="-12" cy="-8" r="7" fill="#a9545c"/><circle cx="12" cy="-8" r="7" fill="#5f4492"/>
+<path d="M-24 22c0-12 6-20 12-20s12 8 12 20zM0 22c0-12 6-20 12-20s12 8 12 20z" fill="#e6b7b4"/>
+<path d="M0 -28c-3-5-11-3-10 3 1 5 10 9 10 9s9-4 10-9c1-6-7-8-10-3z" fill="#a9545c"/>
+</g>
+<!-- timeline -->
+<path d="M84 170h596" stroke="#e9e1d6" stroke-width="10" stroke-linecap="round"/>
+<path d="M84 170h232" stroke="#a9545c" stroke-width="10" stroke-linecap="round"/>
+<path d="M330 170h350" stroke="#e6b7b4" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10"/>
+<circle cx="316" cy="170" r="8" fill="#faf7f2" stroke="#a9545c" stroke-width="3"/>
+<circle cx="680" cy="170" r="8" fill="#faf7f2" stroke="#e6b7b4" stroke-width="3"/>
+<circle cx="48" cy="170" r="26" fill="#dcebea"/>
+<path d="M48 154c-8 10-12 16-12 22a12 12 0 0 0 24 0c0-6-4-12-12-22z" fill="#2f6f73"/>
+<path d="M43 178c0 4 2 6 5 7" fill="none" stroke="#dcebea" stroke-width="2" stroke-linecap="round"/>
+</svg>

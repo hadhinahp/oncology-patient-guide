@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+<defs><g id="ch08-cell"><circle r="30" fill="#faf7f2" stroke="#c9bde3" stroke-width="2.5"/><path d="M-14-6a7 7 0 1 1 10 6 7 7 0 1 1 8 10 7 7 0 1 1-10 4c-6-2-12-10-8-20z" fill="#5f4492"/><g fill="#c9bde3"><circle cx="12" cy="-14" r="2.2"/><circle cx="16" cy="-2" r="2.2"/><circle cx="-16" cy="12" r="2.2"/><circle cx="-4" cy="18" r="2.2"/><circle cx="4" cy="-20" r="2.2"/></g></g></defs>
+<path d="M92 250c-10-96 92-160 214-160 128 0 250 40 250 158 0 120-110 176-246 176-120 0-208-64-218-174z" fill="#efeaf7"/>
+<path d="M442 120l92 30v70c0 66-40 112-92 134-52-22-92-68-92-134v-70z" fill="#c9bde3"/>
+<path d="M442 142l70 23v55c0 52-30 88-70 106-40-18-70-54-70-106v-55z" fill="#5f4492"/>
+<use href="#ch08-cell" x="442" y="226"/>
+<rect x="150" y="138" width="64" height="16" rx="4" fill="#a9545c"/>
+<rect x="158" y="152" width="48" height="10" fill="#c8b8a3"/>
+<path d="M154 162h56v90a12 12 0 0 1-12 12h-32a12 12 0 0 1-12-12z" fill="#faf7f2"/>
+<path d="M154 200h56v52a12 12 0 0 1-12 12h-32a12 12 0 0 1-12-12z" fill="#dcebea"/>
+<rect x="154" y="208" width="56" height="26" fill="#e6b7b4"/>
+<path d="M164 172v20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M154 162h56v90a12 12 0 0 1-12 12h-32a12 12 0 0 1-12-12z" fill="none" stroke="#3d2670" stroke-opacity=".7" stroke-width="2"/>
+<g transform="rotate(-24 260 330)">
+<rect x="96" y="318" width="24" height="24" rx="4" fill="#3d2670"/>
+<rect x="118" y="326" width="46" height="8" fill="#c9bde3"/>
+<rect x="160" y="304" width="12" height="52" rx="4" fill="#5f4492"/>
+<rect x="170" y="312" width="150" height="36" rx="8" fill="#faf7f2"/>
+<rect x="240" y="316" width="76" height="28" rx="5" fill="#dcebea"/>
+<rect x="232" y="316" width="10" height="28" fill="#3d2670"/>
+<path d="M260 312v10M278 312v10M296 312v10" stroke="#5f4492" stroke-opacity=".6" stroke-width="2"/>
+<rect x="170" y="312" width="150" height="36" rx="8" fill="none" stroke="#3d2670" stroke-opacity=".7" stroke-width="2"/>
+<path d="M320 322h14v16h-14z" fill="#c9bde3"/>
+<rect x="332" y="318" width="70" height="24" rx="10" fill="#2f6f73"/>
+<path d="M344 324h40" stroke="#9cc6c4" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<use href="#ch08-cell" x="300" y="136"/>
+<use href="#ch08-cell" x="560" y="372"/>
+<use href="#ch08-cell" transform="translate(112 382) scale(.7)"/>
+<use href="#ch08-cell" transform="translate(596 108) scale(.6)"/>
+<circle cx="370" cy="420" r="4" fill="#c9a227"/>
+<path d="M250 70v14M243 77h14" fill="none" stroke="#9cc6c4" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
